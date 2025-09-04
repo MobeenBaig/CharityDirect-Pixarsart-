@@ -1,0 +1,8 @@
+.table-no-lines th,
+.table-no-lines td {
+  border: none !important;
+}
+
+.table-no-lines tbody tr {
+  border: none !important;
+}

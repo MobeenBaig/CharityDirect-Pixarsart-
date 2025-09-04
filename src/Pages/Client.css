@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+a {
+  text-decoration: none;
+  color: inherit;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: clamp(0.66rem, 0.575rem + 0.25vw, 0.875rem);
+  color: #7795BE;
+  
+}
+.label {
+  font-weight: 500;        /* Medium weight */
+  font-style: normal;      /* Not italic */
+  font-size: clamp(0.68rem, 0.575rem + 0.25vw, 0.875rem);
+}
+.silver-box {
+  width: 100%;
+  background: silver;
+  border-radius: 50px;
+  height: 136px; /* default for below xl */
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+ 
+}
+
+@media (min-width: 1550px) {
+  .silver-box {
+    height: 68px; /* xl and above */
+    padding-left: 12px;
+  padding-right: 12px;
+  }
+}
+
+.custom-height-div {
+  height: 1250px; /* default below xl */
+}
+
+@media (min-width: 1550px) {
+  .custom-height-div {
+    height: 782px; /* xl and above */
+  }
+}
+
+
+.custom-wrap-span {
+  white-space: wrap; /* wrap text by default */
+}
+
+@media (min-width: 1200px) {
+  .custom-wrap-span {
+    white-space: nowrap; /* no wrap on xl and above */
+  }
+}
+
+
+.responsive-padding {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+@media (min-width: 500px) {
+  .responsive-padding {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+
+.t1 {
+      font-family: 'Poppins', sans-serif;
+}
